@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /login
+Disallow: /admin
+Disallow: /invitado
+Disallow: /pacientes
+Disallow: /citas
