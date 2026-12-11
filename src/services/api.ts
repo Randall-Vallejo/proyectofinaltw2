@@ -1,7 +1,8 @@
 import axios from "axios";
 import type { Cita, LoginResponse, Paciente } from "../types";
 
-export const API_URL = import.meta.env.VITE_API_URL || "http://localhost/consultorio-api";
+//export const API_URL = import.meta.env.VITE_API_URL || "http://localhost/consultorio-api";
+export const API_URL = import.meta.env.VITE_API_URL || "https://cord-casa-transit-reflect.trycloudflare.com";
 
 const api = axios.create({
   baseURL: API_URL,
